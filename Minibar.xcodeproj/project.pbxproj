@@ -1,0 +1,871 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07A029DDB864060319C2872D /* MinibarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D1A816AB484A167B9FC381 /* MinibarApp.swift */; };
+		0B76D83D4AB6CC2719C0A826 /* QuotaViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 648113FF271AF5595A30C1CA /* QuotaViewModel.swift */; };
+		0D684D25F8DC1FA47FFAC8B3 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 574353AF92C72C5D8116D021 /* SettingsView.swift */; };
+		1424F60644D7920042217F6D /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DE27E85E9A6E8819A3E874A /* main.swift */; };
+		16E7565F6BBBD982A1EADA4A /* CodexQuotaWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B499F0B340349CD108353F5C /* CodexQuotaWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		220048EFDA9EC65E56BEC938 /* libMinibarCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = C0BA552681F7CD7468707F4F /* libMinibarCore.a */; };
+		2B86F3F9BA2880106F304865 /* libMinibarCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = C0BA552681F7CD7468707F4F /* libMinibarCore.a */; };
+		30395B52F1D1D0535EF99FAF /* libMinibarCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = C0BA552681F7CD7468707F4F /* libMinibarCore.a */; };
+		583C93988231413C4476B34F /* libMinibarCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = C0BA552681F7CD7468707F4F /* libMinibarCore.a */; };
+		58F0F4392B852D3030FF7BC1 /* CodexRateLimitClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B85F1039D9D32718C9E92B54 /* CodexRateLimitClient.swift */; };
+		8E75D8C21E205D6AAD2F7BC5 /* LaunchAgentManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E94B7484D30745676BCD925A /* LaunchAgentManager.swift */; };
+		AA91927CD5F2DF71FC2B66A2 /* QuotaModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272844AD9D0AE23A6E8EC1D3 /* QuotaModels.swift */; };
+		C671CF85B7BAFFDDDCA0B2BB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B045BB1DECB1CF81CD44FA6D /* ContentView.swift */; };
+		CD7177C41C930E9DADFC69F5 /* TokenUsage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 151F8EFE17A35E9BB213E95F /* TokenUsage.swift */; };
+		E6F2D3FCF5B721EAF1EB8A18 /* MinibarCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95B33AE9C87BAB6340C31546 /* MinibarCoreTests.swift */; };
+		FAC70A57F865A9CAA0530120 /* CodexQuotaWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185045EFAA5F59E646BDF545 /* CodexQuotaWidget.swift */; };
+		FEB210DEB9CEE0EFF7C17E80 /* AppPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9841EBD2AD80F2910E62FB28 /* AppPaths.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1E35130B671C9BFB5D767010 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2169D43A3F89DE022F9B8C1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6A62A85303C8CE80E05071F9;
+			remoteInfo = CodexQuotaWidget;
+		};
+		5072A811CF243A474A663646 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2169D43A3F89DE022F9B8C1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 79A5DC5E350A5E599CD17C58;
+			remoteInfo = MinibarCore;
+		};
+		609344D8D4D2A678A6A0DECA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2169D43A3F89DE022F9B8C1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 79A5DC5E350A5E599CD17C58;
+			remoteInfo = MinibarCore;
+		};
+		8593D164D9C49867CA1EC049 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2169D43A3F89DE022F9B8C1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 79A5DC5E350A5E599CD17C58;
+			remoteInfo = MinibarCore;
+		};
+		8B0B44972D06E567B4C1B29D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2169D43A3F89DE022F9B8C1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 79A5DC5E350A5E599CD17C58;
+			remoteInfo = MinibarCore;
+		};
+		929CC4B0FE04B7497F6D362A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2169D43A3F89DE022F9B8C1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F9F8BA9A632E310D52C27E00;
+			remoteInfo = MinibarAgent;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		21204FA1BD246B57BE1D8935 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				16E7565F6BBBD982A1EADA4A /* CodexQuotaWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0DE27E85E9A6E8819A3E874A /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		1007E56247F8967FC01655CE /* MinibarCoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MinibarCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		151F8EFE17A35E9BB213E95F /* TokenUsage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokenUsage.swift; sourceTree = "<group>"; };
+		185045EFAA5F59E646BDF545 /* CodexQuotaWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodexQuotaWidget.swift; sourceTree = "<group>"; };
+		20D1A816AB484A167B9FC381 /* MinibarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MinibarApp.swift; sourceTree = "<group>"; };
+		272844AD9D0AE23A6E8EC1D3 /* QuotaModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuotaModels.swift; sourceTree = "<group>"; };
+		325A7564EA7310B2BA03DD0E /* MinibarAgent */ = {isa = PBXFileReference; includeInIndex = 0; path = MinibarAgent; sourceTree = BUILT_PRODUCTS_DIR; };
+		574353AF92C72C5D8116D021 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		648113FF271AF5595A30C1CA /* QuotaViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuotaViewModel.swift; sourceTree = "<group>"; };
+		95B33AE9C87BAB6340C31546 /* MinibarCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MinibarCoreTests.swift; sourceTree = "<group>"; };
+		9841EBD2AD80F2910E62FB28 /* AppPaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPaths.swift; sourceTree = "<group>"; };
+		B045BB1DECB1CF81CD44FA6D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B499F0B340349CD108353F5C /* CodexQuotaWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CodexQuotaWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B85F1039D9D32718C9E92B54 /* CodexRateLimitClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodexRateLimitClient.swift; sourceTree = "<group>"; };
+		C0BA552681F7CD7468707F4F /* libMinibarCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libMinibarCore.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		DECD4547FE285C981FE698C4 /* MinibarApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MinibarApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E94B7484D30745676BCD925A /* LaunchAgentManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAgentManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A02908E9B4A250F38F0BF78F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B86F3F9BA2880106F304865 /* libMinibarCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC57D8AAD9E4362D2F6852F4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				30395B52F1D1D0535EF99FAF /* libMinibarCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC60B4E25BF874EB434192F8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				220048EFDA9EC65E56BEC938 /* libMinibarCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2CE56224703903B82014E85 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				583C93988231413C4476B34F /* libMinibarCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00DFC4EC01F001EC5DA182AC /* MinibarCore */ = {
+			isa = PBXGroup;
+			children = (
+				9841EBD2AD80F2910E62FB28 /* AppPaths.swift */,
+				B85F1039D9D32718C9E92B54 /* CodexRateLimitClient.swift */,
+				272844AD9D0AE23A6E8EC1D3 /* QuotaModels.swift */,
+				151F8EFE17A35E9BB213E95F /* TokenUsage.swift */,
+			);
+			name = MinibarCore;
+			path = Sources/MinibarCore;
+			sourceTree = "<group>";
+		};
+		1771CC8E1B23CEBF49DE3C84 /* MinibarCoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				95B33AE9C87BAB6340C31546 /* MinibarCoreTests.swift */,
+			);
+			name = MinibarCoreTests;
+			path = Tests/MinibarCoreTests;
+			sourceTree = "<group>";
+		};
+		1FA533C956D3BFEA4AE4022F /* MinibarApp */ = {
+			isa = PBXGroup;
+			children = (
+				B045BB1DECB1CF81CD44FA6D /* ContentView.swift */,
+				E94B7484D30745676BCD925A /* LaunchAgentManager.swift */,
+				20D1A816AB484A167B9FC381 /* MinibarApp.swift */,
+				648113FF271AF5595A30C1CA /* QuotaViewModel.swift */,
+				574353AF92C72C5D8116D021 /* SettingsView.swift */,
+			);
+			name = MinibarApp;
+			path = Sources/MinibarApp;
+			sourceTree = "<group>";
+		};
+		6EC94F339AE123B465EB8D11 = {
+			isa = PBXGroup;
+			children = (
+				892AF5834F6EA8B582C6811B /* CodexQuotaWidget */,
+				E157B6D529B2AD9FA2FF6F5D /* MinibarAgent */,
+				1FA533C956D3BFEA4AE4022F /* MinibarApp */,
+				00DFC4EC01F001EC5DA182AC /* MinibarCore */,
+				1771CC8E1B23CEBF49DE3C84 /* MinibarCoreTests */,
+				E70D86E12BD6F72F80A778AE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		892AF5834F6EA8B582C6811B /* CodexQuotaWidget */ = {
+			isa = PBXGroup;
+			children = (
+				185045EFAA5F59E646BDF545 /* CodexQuotaWidget.swift */,
+			);
+			name = CodexQuotaWidget;
+			path = Sources/CodexQuotaWidget;
+			sourceTree = "<group>";
+		};
+		E157B6D529B2AD9FA2FF6F5D /* MinibarAgent */ = {
+			isa = PBXGroup;
+			children = (
+				0DE27E85E9A6E8819A3E874A /* main.swift */,
+			);
+			name = MinibarAgent;
+			path = Sources/MinibarAgent;
+			sourceTree = "<group>";
+		};
+		E70D86E12BD6F72F80A778AE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B499F0B340349CD108353F5C /* CodexQuotaWidget.appex */,
+				C0BA552681F7CD7468707F4F /* libMinibarCore.a */,
+				325A7564EA7310B2BA03DD0E /* MinibarAgent */,
+				DECD4547FE285C981FE698C4 /* MinibarApp.app */,
+				1007E56247F8967FC01655CE /* MinibarCoreTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2F4F5CD9A9386A9B7E30D0CE /* MinibarCoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC32086D5CED353B48AF0DF9 /* Build configuration list for PBXNativeTarget "MinibarCoreTests" */;
+			buildPhases = (
+				F24161C19BAEAF3DC489A9C9 /* Sources */,
+				DC60B4E25BF874EB434192F8 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				55DBDF7F1277C89D28C6005C /* PBXTargetDependency */,
+			);
+			name = MinibarCoreTests;
+			packageProductDependencies = (
+			);
+			productName = MinibarCoreTests;
+			productReference = 1007E56247F8967FC01655CE /* MinibarCoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6A62A85303C8CE80E05071F9 /* CodexQuotaWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 72A9C21BF31C3B1B2E4FED35 /* Build configuration list for PBXNativeTarget "CodexQuotaWidget" */;
+			buildPhases = (
+				87AD989C1362195D6FFBFC21 /* Sources */,
+				A02908E9B4A250F38F0BF78F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0A823CCA930F5AF12177F0FD /* PBXTargetDependency */,
+			);
+			name = CodexQuotaWidget;
+			packageProductDependencies = (
+			);
+			productName = CodexQuotaWidget;
+			productReference = B499F0B340349CD108353F5C /* CodexQuotaWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		786C36B9560F13D6B5BFB4CE /* MinibarApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6EA15E17FC27E630E1A30733 /* Build configuration list for PBXNativeTarget "MinibarApp" */;
+			buildPhases = (
+				CBAA27BC0151085A14DE295A /* Sources */,
+				DA427B0B5C42C7E5A80EA479 /* Embed refresh helper */,
+				F2CE56224703903B82014E85 /* Frameworks */,
+				21204FA1BD246B57BE1D8935 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6B52E9FC7D339E063F55922D /* PBXTargetDependency */,
+				EB9BDC0959C288B33A5F3078 /* PBXTargetDependency */,
+				4C9E774C572AE4BEC4960A19 /* PBXTargetDependency */,
+			);
+			name = MinibarApp;
+			packageProductDependencies = (
+			);
+			productName = MinibarApp;
+			productReference = DECD4547FE285C981FE698C4 /* MinibarApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		79A5DC5E350A5E599CD17C58 /* MinibarCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 536E785F8A6117027587D5AC /* Build configuration list for PBXNativeTarget "MinibarCore" */;
+			buildPhases = (
+				1E4621C0929D8BF6CB27BD0D /* Sources */,
+				BF6CA51A71659E64AF803EE2 /* Copy Swift Objective-C Interface Header */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MinibarCore;
+			packageProductDependencies = (
+			);
+			productName = MinibarCore;
+			productReference = C0BA552681F7CD7468707F4F /* libMinibarCore.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		F9F8BA9A632E310D52C27E00 /* MinibarAgent */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC6A22806E0D48DEEF5D1829 /* Build configuration list for PBXNativeTarget "MinibarAgent" */;
+			buildPhases = (
+				19BA54D20D74CF24C602FFBB /* Sources */,
+				CC57D8AAD9E4362D2F6852F4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A02D1A9EBFFE43E4A69AECC3 /* PBXTargetDependency */,
+			);
+			name = MinibarAgent;
+			packageProductDependencies = (
+			);
+			productName = MinibarAgent;
+			productReference = 325A7564EA7310B2BA03DD0E /* MinibarAgent */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D2169D43A3F89DE022F9B8C1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2F4F5CD9A9386A9B7E30D0CE = {
+						ProvisioningStyle = Automatic;
+					};
+					6A62A85303C8CE80E05071F9 = {
+						ProvisioningStyle = Automatic;
+					};
+					786C36B9560F13D6B5BFB4CE = {
+						ProvisioningStyle = Automatic;
+					};
+					79A5DC5E350A5E599CD17C58 = {
+						ProvisioningStyle = Automatic;
+					};
+					F9F8BA9A632E310D52C27E00 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 9207E99F7CFF6CE116185D2D /* Build configuration list for PBXProject "Minibar" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 6EC94F339AE123B465EB8D11;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E70D86E12BD6F72F80A778AE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6A62A85303C8CE80E05071F9 /* CodexQuotaWidget */,
+				F9F8BA9A632E310D52C27E00 /* MinibarAgent */,
+				786C36B9560F13D6B5BFB4CE /* MinibarApp */,
+				79A5DC5E350A5E599CD17C58 /* MinibarCore */,
+				2F4F5CD9A9386A9B7E30D0CE /* MinibarCoreTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		BF6CA51A71659E64AF803EE2 /* Copy Swift Objective-C Interface Header */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(DERIVED_SOURCES_DIR)/$(SWIFT_OBJC_INTERFACE_HEADER_NAME)",
+			);
+			name = "Copy Swift Objective-C Interface Header";
+			outputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/include/$(PRODUCT_MODULE_NAME)/$(SWIFT_OBJC_INTERFACE_HEADER_NAME)",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "ditto \"${SCRIPT_INPUT_FILE_0}\" \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+		};
+		DA427B0B5C42C7E5A80EA479 /* Embed refresh helper */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Embed refresh helper";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(CONTENTS_FOLDER_PATH)/Helpers/MinibarAgent",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nDESTINATION=\"$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/Helpers\"\nmkdir -p \"$DESTINATION\"\ncp \"$BUILT_PRODUCTS_DIR/MinibarAgent\" \"$DESTINATION/MinibarAgent\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		19BA54D20D74CF24C602FFBB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1424F60644D7920042217F6D /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1E4621C0929D8BF6CB27BD0D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FEB210DEB9CEE0EFF7C17E80 /* AppPaths.swift in Sources */,
+				58F0F4392B852D3030FF7BC1 /* CodexRateLimitClient.swift in Sources */,
+				AA91927CD5F2DF71FC2B66A2 /* QuotaModels.swift in Sources */,
+				CD7177C41C930E9DADFC69F5 /* TokenUsage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		87AD989C1362195D6FFBFC21 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAC70A57F865A9CAA0530120 /* CodexQuotaWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CBAA27BC0151085A14DE295A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C671CF85B7BAFFDDDCA0B2BB /* ContentView.swift in Sources */,
+				8E75D8C21E205D6AAD2F7BC5 /* LaunchAgentManager.swift in Sources */,
+				07A029DDB864060319C2872D /* MinibarApp.swift in Sources */,
+				0B76D83D4AB6CC2719C0A826 /* QuotaViewModel.swift in Sources */,
+				0D684D25F8DC1FA47FFAC8B3 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F24161C19BAEAF3DC489A9C9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6F2D3FCF5B721EAF1EB8A18 /* MinibarCoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0A823CCA930F5AF12177F0FD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 79A5DC5E350A5E599CD17C58 /* MinibarCore */;
+			targetProxy = 8593D164D9C49867CA1EC049 /* PBXContainerItemProxy */;
+		};
+		4C9E774C572AE4BEC4960A19 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6A62A85303C8CE80E05071F9 /* CodexQuotaWidget */;
+			targetProxy = 1E35130B671C9BFB5D767010 /* PBXContainerItemProxy */;
+		};
+		55DBDF7F1277C89D28C6005C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 79A5DC5E350A5E599CD17C58 /* MinibarCore */;
+			targetProxy = 609344D8D4D2A678A6A0DECA /* PBXContainerItemProxy */;
+		};
+		6B52E9FC7D339E063F55922D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 79A5DC5E350A5E599CD17C58 /* MinibarCore */;
+			targetProxy = 8B0B44972D06E567B4C1B29D /* PBXContainerItemProxy */;
+		};
+		A02D1A9EBFFE43E4A69AECC3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 79A5DC5E350A5E599CD17C58 /* MinibarCore */;
+			targetProxy = 5072A811CF243A474A663646 /* PBXContainerItemProxy */;
+		};
+		EB9BDC0959C288B33A5F3078 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F9F8BA9A632E310D52C27E00 /* MinibarAgent */;
+			targetProxy = 929CC4B0FE04B7497F6D362A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		040D81CEEF01EE61FE1F6393 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		3DC991571059596BBB1DA584 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/MinibarApp.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Minibar;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.henry1786580051-lang.minibar";
+				PRODUCT_NAME = Minibar;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		3F869F86C0658E2766C4AF9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_NAME = MinibarAgent;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		47496BD357ACC06D7219F072 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/CodexQuotaWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.henry1786580051-lang.minibar.widget";
+				PRODUCT_NAME = CodexQuotaWidget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		570ED29263732B2BC1B7FEE4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		9825E37FA3C8ADEB7C6770D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/MinibarApp.entitlements;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Minibar;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.henry1786580051-lang.minibar";
+				PRODUCT_NAME = Minibar;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		A749F6610EFE69FC6CE93C49 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/CodexQuotaWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.henry1786580051-lang.minibar.widget";
+				PRODUCT_NAME = CodexQuotaWidget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		AD207BA870BC9AE61E0637EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		AD42CA22EC94AB28363EFC4B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_NAME = MinibarAgent;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		E66547DE8E77BC250B05E1D8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		EEBBB733F101E080485FE700 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 10;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.3.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FE61CB9BA6F42C844B9F94B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 10;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.3.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		536E785F8A6117027587D5AC /* Build configuration list for PBXNativeTarget "MinibarCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				570ED29263732B2BC1B7FEE4 /* Debug */,
+				E66547DE8E77BC250B05E1D8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6EA15E17FC27E630E1A30733 /* Build configuration list for PBXNativeTarget "MinibarApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3DC991571059596BBB1DA584 /* Debug */,
+				9825E37FA3C8ADEB7C6770D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		72A9C21BF31C3B1B2E4FED35 /* Build configuration list for PBXNativeTarget "CodexQuotaWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47496BD357ACC06D7219F072 /* Debug */,
+				A749F6610EFE69FC6CE93C49 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9207E99F7CFF6CE116185D2D /* Build configuration list for PBXProject "Minibar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEBBB733F101E080485FE700 /* Debug */,
+				FE61CB9BA6F42C844B9F94B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BC32086D5CED353B48AF0DF9 /* Build configuration list for PBXNativeTarget "MinibarCoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD207BA870BC9AE61E0637EE /* Debug */,
+				040D81CEEF01EE61FE1F6393 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BC6A22806E0D48DEEF5D1829 /* Build configuration list for PBXNativeTarget "MinibarAgent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD42CA22EC94AB28363EFC4B /* Debug */,
+				3F869F86C0658E2766C4AF9D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D2169D43A3F89DE022F9B8C1 /* Project object */;
+}

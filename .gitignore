@@ -1,0 +1,28 @@
+# Swift / Xcode build products
+.build/
+build/
+DerivedData/
+.release-build/
+artifacts/
+
+# Per-user Xcode state
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# Local configuration, caches, logs, and generated usage data
+.DS_Store
+*.log
+*.dmg
+*.zip
+SHA256SUMS.txt
+settings.json
+quota.json
+token-usage.json
+.env
+.env.*
+*.p12
+*.cer
+*.provisionprofile
+*.mobileprovision

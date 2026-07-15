@@ -1,0 +1,22 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Privacy audit
+        run: ./scripts/verify_privacy.sh
+      - name: Swift tests
+        run: swift test
+      - name: Build app and widgets
+        run: >-
+          xcodebuild -project Minibar.xcodeproj -scheme Minibar
+          -configuration Release -derivedDataPath "$RUNNER_TEMP/MinibarDerivedData"
+          CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=YES
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS=NO ENABLE_HARDENED_RUNTIME=YES build

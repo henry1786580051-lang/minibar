@@ -1,0 +1,13 @@
+Minibar 0.3.0 Technical Preview
+
+安装：
+1. 将 Minibar.app 拖入 Applications。
+2. 此技术预览使用本地 ad-hoc 签名且未经过 Apple 公证。首次启动时，请在 Finder 中右键 Minibar，选择“打开”。
+3. 确认 Codex/ChatGPT 已安装并使用 ChatGPT 账户登录。
+4. 在桌面右键选择“编辑小组件”，搜索 Minibar 或 Codex。
+
+隐私：
+Minibar 不保存或上传登录令牌、聊天内容或账户资料。额度与 Token 活动由本机 Codex 提供；官方活动不可用时才读取本机会话中的 Token 计数事件。
+
+项目主页：
+https://github.com/henry1786580051-lang/minibar

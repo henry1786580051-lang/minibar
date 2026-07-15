@@ -1,0 +1,32 @@
+name: Publish Technical Preview
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Semantic version without the v prefix
+        required: true
+        default: 0.3.0
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build release assets
+        run: ./scripts/build_release.sh "${{ inputs.version }}"
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: >-
+          gh release create "v$VERSION"
+          "artifacts/v$VERSION/Minibar-$VERSION-universal.dmg"
+          "artifacts/v$VERSION/Minibar-$VERSION-universal.zip"
+          "artifacts/v$VERSION/SHA256SUMS.txt"
+          --target "$GITHUB_SHA"
+          --title "Minibar $VERSION Technical Preview"
+          --notes-file "RELEASE_NOTES_$VERSION.md"
