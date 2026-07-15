@@ -9,7 +9,7 @@ jobs:
   test:
     runs-on: macos-15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Privacy audit
         run: ./scripts/verify_privacy.sh
       - name: Swift tests
