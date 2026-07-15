@@ -2,6 +2,10 @@
 
 Minibar 是一个开源 macOS Codex 额度小组件，在桌面显示额度窗口、刷新时间和最近 7 天 Token 趋势。
 
+## 运行截图
+
+![Minibar Codex 额度与最近 7 天 Token 趋势小组件](docs/images/minibar-dashboard.png)
+
 ## 功能
 
 - 显示 5 小时额度、周额度、刷新时间和当前计划。
