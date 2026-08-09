@@ -190,8 +190,8 @@ struct CodexQuotaWidgetView: View {
             Image(systemName: "terminal.fill")
             Text("Codex").font(.headline)
             Spacer()
-            if let plan = entry.snapshot?.planType {
-                Text(plan.uppercased())
+            if let plan = entry.snapshot?.displayPlanName {
+                Text(plan)
                     .font(.caption2.weight(.semibold))
                     .foregroundStyle(.white.opacity(0.6))
             }

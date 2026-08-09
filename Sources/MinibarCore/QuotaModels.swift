@@ -48,6 +48,31 @@ public struct QuotaSnapshot: Codable, Equatable, Sendable {
     public let planType: String?
     public let reachedLimitType: String?
 
+    /// A user-facing subscription name. The app server may return internal
+    /// identifiers such as `prolite`; those should never leak into the UI.
+    public var displayPlanName: String? {
+        guard let planType else { return nil }
+
+        let trimmed = planType.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty else { return nil }
+
+        let canonical = trimmed
+            .lowercased()
+            .filter { $0.isLetter || $0.isNumber }
+
+        switch canonical {
+        case "pro", "prolite", "chatgptpro", "chatgptprolite":
+            return "PRO"
+        case "plus", "chatgptplus":
+            return "PLUS"
+        default:
+            return trimmed
+                .replacingOccurrences(of: "_", with: " ")
+                .replacingOccurrences(of: "-", with: " ")
+                .uppercased()
+        }
+    }
+
     public init(
         fetchedAt: Date = Date(),
         primary: QuotaWindow?,

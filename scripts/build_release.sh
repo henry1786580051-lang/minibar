@@ -2,14 +2,16 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-VERSION="${1:-0.3.0}"
+VERSION="${1:-0.3.1}"
 
 if [[ ! "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
-  echo "Version must use MAJOR.MINOR.PATCH, for example 0.3.0" >&2
+  echo "Version must use MAJOR.MINOR.PATCH, for example 0.3.1" >&2
   exit 1
 fi
 
-BUILD_ROOT="$ROOT/.release-build/v$VERSION"
+# Keep signed build products outside Desktop/iCloud/File Provider folders. Those
+# locations may attach Finder metadata that makes codesign reject the bundle.
+BUILD_ROOT="${TMPDIR:-/tmp}/minibar-release/v$VERSION"
 DERIVED_DATA="$BUILD_ROOT/DerivedData"
 STAGING="$BUILD_ROOT/dmg"
 PRODUCTS="$DERIVED_DATA/Build/Products/Release"

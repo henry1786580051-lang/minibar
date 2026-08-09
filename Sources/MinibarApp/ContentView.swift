@@ -11,7 +11,7 @@ struct ContentView: View {
                 VStack(alignment: .leading, spacing: 3) {
                     Text("Codex 额度")
                         .font(.title2.weight(.semibold))
-                    Text(model.snapshot?.planType?.uppercased() ?? "本机账户")
+                    Text(model.snapshot?.displayPlanName ?? "本机账户")
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }
