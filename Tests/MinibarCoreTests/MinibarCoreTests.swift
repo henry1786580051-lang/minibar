@@ -29,6 +29,24 @@ import Testing
     #expect(snapshot.planType == "pro")
 }
 
+@Test func internalPlanIdentifiersHaveUserFacingNames() {
+    func displayName(for planType: String) -> String? {
+        QuotaSnapshot(
+            primary: nil,
+            secondary: nil,
+            credits: nil,
+            planType: planType,
+            reachedLimitType: nil
+        ).displayPlanName
+    }
+
+    #expect(displayName(for: "prolite") == "PRO")
+    #expect(displayName(for: "pro_lite") == "PRO")
+    #expect(displayName(for: "chatgpt-pro") == "PRO")
+    #expect(displayName(for: "plus") == "PLUS")
+    #expect(displayName(for: "enterprise_special") == "ENTERPRISE SPECIAL")
+}
+
 @Test func weeklyWindowCanArriveAsPrimary() {
     let snapshot = CodexRateLimitClient.snapshot(from: [
         "primary": ["usedPercent": 61, "windowDurationMins": 10_080, "resetsAt": 1_800_000_000],
