@@ -53,10 +53,10 @@ xcodebuild -project Minibar.xcodeproj -scheme Minibar -configuration Debug build
 构建技术预览发布包：
 
 ```sh
-./scripts/build_release.sh 0.3.1
+./scripts/build_release.sh 0.3.2
 ```
 
-产物会写入 `artifacts/v0.3.1/`，包括 DMG、ZIP 和 SHA-256 校验文件。
+产物会写入 `artifacts/v0.3.2/`，包括 DMG、ZIP 和 SHA-256 校验文件。
 
 ## 项目结构
 

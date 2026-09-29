@@ -2,10 +2,10 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-VERSION="${1:-0.3.1}"
+VERSION="${1:-0.3.2}"
 
 if [[ ! "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
-  echo "Version must use MAJOR.MINOR.PATCH, for example 0.3.1" >&2
+  echo "Version must use MAJOR.MINOR.PATCH, for example 0.3.2" >&2
   exit 1
 fi
 

@@ -25,7 +25,7 @@ xcodebuild -project Minibar.xcodeproj -scheme Minibar -configuration Debug build
 维护者可运行：
 
 ```sh
-./scripts/build_release.sh 0.3.0
+./scripts/build_release.sh 0.3.2
 ```
 
-生成的文件位于 `artifacts/v0.3.0/`，该目录不会进入 Git。
+生成的文件位于 `artifacts/v0.3.2/`，该目录不会进入 Git。

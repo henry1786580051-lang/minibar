@@ -2,13 +2,17 @@
 
 本项目遵循语义化版本，发布日期使用 `YYYY-MM-DD`。
 
-## [未发布]
+## [0.3.2] - 2026-09-30
 
 ### 修复
 
 - 支持桌面应用更新后的 `codex-cli/bin/codex` 启动路径，兼容旧目录布局。
 - 自动修复已保存的失效桌面应用路径，恢复主应用和后台助手的额度刷新。
 - 增加 Codex.app 和用户 Applications 目录检测，保留有效的自定义路径。
+
+### 测试
+
+- 增加新旧桌面应用目录、旧设置迁移及自定义路径的回归测试。
 
 ## [0.3.1] - 2026-08-09
 
@@ -48,5 +52,6 @@
 - 不保存或上传 ChatGPT/Codex 登录凭据。
 - 所有快照、设置和回退日志解析均在本机完成。
 
+[0.3.2]: https://github.com/henry1786580051-lang/minibar/releases/tag/v0.3.2
 [0.3.1]: https://github.com/henry1786580051-lang/minibar/releases/tag/v0.3.1
 [0.3.0]: https://github.com/henry1786580051-lang/minibar/releases/tag/v0.3.0
