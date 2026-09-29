@@ -229,17 +229,10 @@ public final class CodexRateLimitClient {
     }()
 
     private func resolveExecutable(_ path: String) throws -> String {
-        if path.contains("/") {
-            guard FileManager.default.isExecutableFile(atPath: path) else {
-                throw CodexClientError.executableNotFound(path)
-            }
-            return path
-        }
-        let known = CodexExecutableLocator.defaultPath()
-        guard known != "codex", FileManager.default.isExecutableFile(atPath: known) else {
+        guard let resolved = CodexExecutableLocator.resolvedPath(path) else {
             throw CodexClientError.executableNotFound(path)
         }
-        return known
+        return resolved
     }
 
     private func send(_ object: [String: Any], to handle: FileHandle) throws {

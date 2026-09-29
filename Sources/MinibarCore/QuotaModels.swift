@@ -110,13 +110,45 @@ public struct MinibarSettings: Codable, Equatable, Sendable {
 public enum CodexExecutableLocator {
     public static func defaultPath(fileManager: FileManager = .default) -> String {
         let home = fileManager.homeDirectoryForCurrentUser.path
-        let candidates = [
-            "/Applications/ChatGPT.app/Contents/Resources/codex",
+        let applications = [
+            "/Applications/ChatGPT.app",
+            "/Applications/Codex.app",
+            "\(home)/Applications/ChatGPT.app",
+            "\(home)/Applications/Codex.app",
+        ]
+        let candidates = applications.flatMap(bundledExecutablePaths) + [
             "/opt/homebrew/bin/codex",
             "/usr/local/bin/codex",
             "\(home)/.local/bin/codex",
             "\(home)/.npm-global/bin/codex",
         ]
         return candidates.first(where: fileManager.isExecutableFile(atPath:)) ?? "codex"
+    }
+
+    public static func resolvedPath(_ path: String, fileManager: FileManager = .default) -> String? {
+        if fileManager.isExecutableFile(atPath: path) { return path }
+        if path == "codex" {
+            let detected = defaultPath(fileManager: fileManager)
+            return detected == "codex" ? nil : detected
+        }
+
+        // Desktop updates can move the bundled CLI. Repair only recognized app
+        // paths, so a missing custom executable still produces a useful error.
+        for suffix in bundledSuffixes where path.hasSuffix(suffix) {
+            let appPath = String(path.dropLast(suffix.count))
+            let appName = URL(fileURLWithPath: appPath).lastPathComponent
+            guard ["ChatGPT.app", "Codex.app"].contains(appName) else { continue }
+            return bundledExecutablePaths(appPath).first(where: fileManager.isExecutableFile(atPath:))
+        }
+        return nil
+    }
+
+    private static let bundledSuffixes = [
+        "/Contents/Resources/codex-cli/bin/codex",
+        "/Contents/Resources/codex",
+    ]
+
+    private static func bundledExecutablePaths(_ appPath: String) -> [String] {
+        bundledSuffixes.map { appPath + $0 }
     }
 }

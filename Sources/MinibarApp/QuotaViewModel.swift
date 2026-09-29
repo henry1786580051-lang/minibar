@@ -14,6 +14,8 @@ final class QuotaViewModel: ObservableObject {
     init() {
         settings = (try? JSONFileStore.read(MinibarSettings.self, from: AppPaths.settingsURL()))
             ?? MinibarSettings()
+        settings.codexExecutablePath = CodexExecutableLocator.resolvedPath(settings.codexExecutablePath)
+            ?? settings.codexExecutablePath
         snapshot = try? JSONFileStore.read(QuotaSnapshot.self, from: AppPaths.snapshotURL())
         tokenUsage = try? JSONFileStore.read(TokenUsageSnapshot.self, from: AppPaths.tokenUsageURL())
         backgroundRefreshInstalled = LaunchAgentManager.isInstalled
@@ -57,6 +59,8 @@ final class QuotaViewModel: ObservableObject {
 
     func saveSettingsAndInstallAgent() throws {
         settings.refreshMinutes = MinibarSettings.clamp(settings.refreshMinutes)
+        settings.codexExecutablePath = CodexExecutableLocator.resolvedPath(settings.codexExecutablePath)
+            ?? settings.codexExecutablePath
         try JSONFileStore.write(settings, to: AppPaths.settingsURL())
         try JSONFileStore.write(settings, to: AppPaths.widgetSettingsURL())
         try LaunchAgentManager.installOrUpdate(

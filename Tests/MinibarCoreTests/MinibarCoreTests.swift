@@ -14,6 +14,51 @@ import Testing
     #expect(MinibarSettings.clamp(500) == 120)
 }
 
+@Test func executableLocatorDetectsNewAndLegacyDesktopLayouts() {
+    let current = "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex"
+    let legacy = "/Applications/ChatGPT.app/Contents/Resources/codex"
+    #expect(CodexExecutableLocator.defaultPath(fileManager: ExecutableFileManager([current, legacy])) == current)
+    #expect(CodexExecutableLocator.defaultPath(fileManager: ExecutableFileManager([legacy])) == legacy)
+    #expect(CodexExecutableLocator.resolvedPath("codex", fileManager: ExecutableFileManager([current])) == current)
+    #expect(CodexExecutableLocator.resolvedPath("codex", fileManager: ExecutableFileManager([])) == nil)
+}
+
+@Test func executableLocatorRepairsSavedDesktopPathsAfterUpdates() {
+    let legacy = "/Applications/ChatGPT.app/Contents/Resources/codex"
+    let current = "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex"
+    #expect(CodexExecutableLocator.resolvedPath(legacy, fileManager: ExecutableFileManager([current])) == current)
+    #expect(CodexExecutableLocator.resolvedPath(current, fileManager: ExecutableFileManager([legacy])) == legacy)
+
+    let movedApp = "/tmp/Custom Applications/Codex.app"
+    #expect(CodexExecutableLocator.resolvedPath(
+        movedApp + "/Contents/Resources/codex",
+        fileManager: ExecutableFileManager([movedApp + "/Contents/Resources/codex-cli/bin/codex"])
+    ) == movedApp + "/Contents/Resources/codex-cli/bin/codex")
+}
+
+@Test func executableLocatorDetectsCodexAndUserApplications() {
+    let manager = ExecutableFileManager([])
+    for app in ["/Applications/Codex.app", manager.homeDirectoryForCurrentUser.path + "/Applications/ChatGPT.app"] {
+        let executable = app + "/Contents/Resources/codex-cli/bin/codex"
+        #expect(CodexExecutableLocator.defaultPath(fileManager: ExecutableFileManager([executable])) == executable)
+    }
+}
+
+@Test func executableLocatorPreservesCustomPathsAndReportsMissingExecutables() {
+    let custom = "/tmp/custom-codex"
+    let legacy = "/Applications/ChatGPT.app/Contents/Resources/codex"
+    let current = "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex"
+    let manager = ExecutableFileManager([custom, legacy, current])
+    #expect(CodexExecutableLocator.resolvedPath(custom, fileManager: manager) == custom)
+    #expect(CodexExecutableLocator.resolvedPath(legacy, fileManager: manager) == legacy)
+    #expect(CodexExecutableLocator.resolvedPath("/tmp/missing-codex", fileManager: manager) == nil)
+    #expect(CodexExecutableLocator.resolvedPath(
+        "/Applications/Other.app/Contents/Resources/codex",
+        fileManager: manager
+    ) == nil)
+    #expect(CodexExecutableLocator.resolvedPath(legacy, fileManager: ExecutableFileManager([])) == nil)
+}
+
 @Test func appServerPayloadParsing() throws {
     let snapshot = CodexRateLimitClient.snapshot(from: [
         "primary": ["usedPercent": 25, "windowDurationMins": 300, "resetsAt": 1_800_000_000],
@@ -186,4 +231,17 @@ private func tokenEvent(
     """
     {"timestamp":"\(timestamp)","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"input_tokens":\(input),"cached_input_tokens":\(cached),"output_tokens":\(output),"reasoning_output_tokens":\(reasoning),"total_tokens":\(total)}}}}
     """
+}
+
+private final class ExecutableFileManager: FileManager, @unchecked Sendable {
+    private let executables: Set<String>
+
+    init(_ executables: Set<String>) {
+        self.executables = executables
+        super.init()
+    }
+
+    override func isExecutableFile(atPath path: String) -> Bool {
+        executables.contains(path)
+    }
 }
